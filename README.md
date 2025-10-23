@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://picsum.photos/seed/clinic-preview/800/400" alt="MediCare Clinic Preview" />
+  <img src="https://picsum.photos/seed/clinic/600/400.jpg" alt="MediCare Clinic Preview" />
 </p>
 
 <h2 align="center">🏥 Modern Medical Practice Website Template</h2>
