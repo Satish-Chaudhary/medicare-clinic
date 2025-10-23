@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCare Clinic - Book Your Appointment</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header id="header">
+    <div class="container header-container">
+      <div class="logo">
+        <i class="fas fa-hospital"></i>
+        <span>MediCare Clinic</span>
+      </div>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#appointment">Appointment</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu-btn" id="mobile-menu-btn">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content glass">
+      <h1>Your Health is Our Priority</h1>
+      <p>Providing exceptional healthcare services with compassion and expertise. Book your appointment today and experience the difference.</p>
+      <a href="#appointment" class="btn">Book an Appointment</a>
+    </div>
+  </section>
+
+  <!-- Appointment Section -->
+  <section class="appointment" id="appointment">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Book an Appointment</h2>
+        <p>Fill out the form below to schedule your appointment with our specialists.</p>
+      </div>
+      <form class="appointment-form glass fade-in" id="appointment-form">
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" class="form-control" id="name" placeholder=" " required>
+            <label for="name" class="floating-label">Full Name</label>
+            <div class="form-message" id="name-error"></div>
+          </div>
+          <div class="form-group">
+            <input type="email" class="form-control" id="email" placeholder=" " required>
+            <label for="email" class="floating-label">Email Address</label>
+            <div class="form-message" id="email-error"></div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <input type="tel" class="form-control" id="phone" placeholder=" " required>
+            <label for="phone" class="floating-label">Phone Number</label>
+            <div class="form-message" id="phone-error"></div>
+          </div>
+          <div class="form-group">
+            <input type="datetime-local" class="form-control" id="datetime" placeholder=" " required>
+            <label for="datetime" class="floating-label">Date & Time</label>
+            <div class="form-message" id="datetime-error"></div>
+          </div>
+        </div>
+        <div class="form-group">
+          <select class="form-control" id="doctor" required>
+            <option value="" disabled selected>Select a Doctor</option>
+            <option value="dr-smith">Dr. John Smith - Cardiologist</option>
+            <option value="dr-johnson">Dr. Emily Johnson - Dermatologist</option>
+            <option value="dr-williams">Dr. Michael Williams - Neurologist</option>
+            <option value="dr-brown">Dr. Sarah Brown - Pediatrician</option>
+            <option value="dr-davis">Dr. Robert Davis - Orthopedic</option>
+          </select>
+          <div class="form-message" id="doctor-error"></div>
+        </div>
+        <div class="form-group">
+          <textarea class="form-control" id="notes" rows="4" placeholder=" "></textarea>
+          <label for="notes" class="floating-label">Additional Notes</label>
+          /div>
+          <button type="submit" class="btn btn-submit">Submit Appointment Request</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Our Services</h2>
+        <p>We offer a wide range of medical services to meet your healthcare needs.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card glass fade-in">
+          <div class="service-icon">
+            <i class="fas fa-stethoscope"></i>
+          </div>
+          <h3>General Medicine</h3>
+          <p>Comprehensive healthcare services for all ages, focusing on prevention, diagnosis, and treatment of various illnesses.</p>
+        </div>
+        <div class="service-card glass fade-in">
+          <div class="service-icon">
+            <i class="fas fa-heartbeat"></i>
+          </div>
+          <h3>Cardiology</h3>
+          <p>Expert care for heart-related conditions, from preventive screenings to advanced treatments for cardiovascular diseases.</p>
+        </div>
+        <div class="service-card glass fade-in">
+          <div class="service-icon">
+            <i class="fas fa-brain"></i>
+          </div>
+          <h3>Neurology</h3>
+          <p>Specialized diagnosis and treatment of disorders affecting the brain, spinal cord, and nervous system.</p>
+        </div>
+        <div class="service-card glass fade-in">
+          <div class="service-icon">
+            <i class="fas fa-child"></i>
+          </div>
+          <h3>Pediatrics</h3>
+          <p>Comprehensive healthcare services for infants, children, and adolescents, focusing on their unique needs.</p>
+        </div>
+        <div class="service-card glass fade-in">
+          <div class="service-icon">
+            <i class="fas fa-bone"></i>
+          </div>
+          <h3>Orthopedics</h3>
+          <p>Treatment for musculoskeletal conditions, including bones, joints, ligaments, tendons, and muscles.</p>
+        </div>
+        <div class="service-card glass fade-in">
+          <div class="service-icon">
+            <i class="fas fa-x-ray"></i>
+          </div>
+          <h3>Diagnostics</h3>
+          <p>State-of-the-art imaging and laboratory services to accurately diagnose and monitor health conditions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>About Our Clinic</h2>
+        <p>Learn more about our commitment to providing exceptional healthcare.</p>
+      </div>
+      <div class="about-container">
+        <div class="about-image fade-in">
+          <img src="https://picsum.photos/seed/clinic/600/400.jpg" alt="MediCare Clinic">
+        </div>
+        <div class="about-content fade-in">
+          <h3>Excellence in Healthcare Since 2005</h3>
+          <p>MediCare Clinic has been providing exceptional healthcare services to our community for over 15 years. Our team of dedicated professionals is committed to delivering personalized care tailored to each patient's unique needs.</p>
+          <p>We combine cutting-edge medical technology with a compassionate approach to ensure the best possible outcomes for our patients. Your health and well-being are our top priorities.</p>
+          <div class="about-features">
+            <div class="feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Experienced Medical Staff</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-check-circle"></i>
+              <span>State-of-the-Art Facilities</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Comprehensive Services</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Patient-Centered Care</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Contact Us</h2>
+        <p>Have questions or need assistance? Reach out to our team.</p>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info glass fade-in">
+          <h3>Get in Touch</h3>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Address</h4>
+              <p>123 Healthcare Avenue, Medical District, City 12345</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>(123) 456-7890</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>info@medicareclinic.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Monday - Friday: 8:00 AM - 6:00 PM</p>
+              <p>Saturday: 9:00 AM - 2:00 PM</p>
+              <p>Sunday: Closed</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form glass fade-in" id="contact-form">
+          <div class="form-group">
+            <input type="text" class="form-control" id="contact-name" placeholder=" " required>
+            <label for="contact-name" class="floating-label">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" class="form-control" id="contact-email" placeholder=" " required>
+            <label for="contact-email" class="floating-label">Email Address</label>
+          </div>
+          <div class="form-group">
+            <input type="text" class="form-control" id="subject" placeholder=" " required>
+            <label for="subject" class="floating-label">Subject</label>
+          </div>
+          <div class="form-group">
+            <textarea class="form-control" id="message" rows="5" placeholder=" " required></textarea>
+            <label for="message" class="floating-label">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h4>MediCare Clinic</h4>
+          <p>Providing exceptional healthcare services with compassion and expertise since 2005.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#appointment">Appointment</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">General Medicine</a></li>
+            <li><a href="#">Cardiology</a></li>
+            <li><a href="#">Neurology</a></li>
+            <li><a href="#">Pediatrics</a></li>
+            <li><a href="#">Orthopedics</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p>Subscribe to our newsletter for health tips and updates.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Your email" required>
+            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2023 MediCare Clinic. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Success Message -->
+  <div class="success-message" id="success-message">
+    <i class="fas fa-check-circle"></i> <span id="success-text">Success!</span>
+  </div>
+<script src="script.js"></script>
+</body>
+
+</html>
